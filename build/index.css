@@ -1,0 +1,372 @@
+body{
+    position: relative;
+    
+}
+.layerone{
+    width: 100%;
+
+    
+    position: absolute;
+}
+#layertwo{
+    position: fixed;
+    width: 100%;
+    height: 100vh;
+    background-color: rgba(0, 0, 0, 0.562);
+    /* display: none; */
+}
+
+#companylogo{
+    width:0px;
+    height: 80px;
+    display: flex;
+    align-items: center;
+    justify-content: space-evenly;
+
+}
+    
+
+.imggedu{
+    width: 80px;
+    height: 80px;
+    border-radius: 40px;
+    margin-right: 10px;
+    margin-left: 10px;
+}
+header {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    background-color: #f8f8f8;
+}
+
+#navMobile{
+    display: none;
+}
+#naMobile{
+    width: 150px;
+    height: 50px;
+    display: grid;
+    align-items: center;
+    justify-content: end;
+    display: none;
+    text-align: center;
+}
+#newlist{
+    display: flex;
+    align-items: center;
+    justify-content: space-evenly;
+    gap: 40px;
+    list-style: none;
+    
+}
+
+.bugerManu{
+    background-color: rgb(23, 24, 24);
+    width: 50px;
+    height: 10px;
+    margin: 5px 0px;
+    border-radius: 10px;
+    margin-right: 5px;
+}
+
+#outter{
+    width: 500px;
+    height: 500px;
+    background-color: rgba(181, 181, 184, 0.616);
+    position: absolute;
+}
+#inner{
+    width: 50px;
+    height: 50px;
+    background-color: rgb(235, 198, 198);
+    position: relative;
+    bottom: 0px;
+    right: 0px;
+}
+#sectionOne{
+    display: flex;
+    align-items: center;
+    justify-content: space-evenly;
+    background-image: url("./assest/imgdog.png");
+    background-size: cover;
+    background-attachment: fixed;  
+    height: 60vh; 
+}
+#bioinfo, #bioimg{
+    width: 40%;
+    height: 45vh;
+    border-radius: 20px;
+    padding: 10px;
+    background-color: rgb(199 199 195 / 76%);
+    display: grid;
+
+    align-items: center;
+    justify-content: center;
+
+}
+.umar{
+    width: 200px;
+    height: 200px;
+    border-radius: 100px;
+}
+.diver{
+    text-align: center;
+}
+#sectionTwo{
+    width: 100%;
+    height: 60vh;
+
+}
+
+    
+.secTwocontainer {
+    display: flex;
+    
+    align-items: center;
+    justify-content: space-evenly;
+    /* background-color: blue; */
+}
+
+
+    
+
+.skills {
+    width: 300px;
+    height: 300px;
+    display: flex;
+
+    align-items: center;
+    justify-content: center;
+    
+    border-radius: 20px;
+}
+
+#sectionthree{
+    width: 100%;
+    height: 60vh;
+    display: flex;
+    justify-content: space-evenly;
+    background-color: rgba(181, 181, 185, 0.651);
+}
+#CONTECTinfo{
+    width: 100px;
+    height: 80vh;
+    background-color: aqua;
+    display: flex;
+    align-content: center;
+    justify-content: space-evenly;
+
+
+}
+
+#EMAILinfo{
+    width: 100px;
+    height: 80vh;
+    display: flex;
+    align-items: center;
+    justify-content: space-evenly;
+    background-color: black;
+}
+#ADRESSinfo{
+    width: 100px;
+    height: 80vh;
+    display: flex;
+    align-items: center;
+    background-color: beige;
+    justify-content: space-between;
+}
+
+#footer{
+    width: 100%;
+    height: 20vh;
+    background-color: rgba(147, 147, 161, 0.582);
+}
+.footerlayer {
+    width: 100%;
+    height: 50%;
+    display: flex
+;
+    align-items: center;
+    justify-content: space-evenly;
+    background-color: #f1f4ee;
+}
+
+#footermainlogo{
+    width: 80px;
+    height: 80px;
+    border-radius: 40px;
+    margin-right: 10px;
+    
+}
+#footerlogo{
+
+
+
+    display: flex;
+
+    align-items: center;
+    justify-content: space-evenly;
+    
+
+}
+#footernewlist{
+    display: flex;
+    align-items: center;
+    justify-content: space-evenly;
+    gap: 40px;
+    
+
+}
+.fl2{
+    display: center;
+    align-items: center;
+    justify-content: center;
+
+}
+.layertwocon{
+    position: relative;
+    width: 100%;
+    height: 100%;
+}
+.background{
+    position: absolute;
+    width: 100%;
+    height: 100%;
+}
+.suface{
+    position: absolute;
+    width: 60%;
+    height: 100%;
+    background: white;
+}
+.sufacelayer{
+    width: 100%;
+    height: 100%;
+}
+.topsufacelayer{
+    display: flex;
+    align-items: center;
+    justify-content: space-evenly;
+}
+#imgrut{
+    width: 50px;
+    height: 50px;
+    border-radius: 25px;
+}
+#layertwo{
+    display: none;
+}
+.surfacemanu{
+    display: grid;
+    align-items: center;
+    justify-content: center;
+    gap: 50px;
+    list-style: none;
+}
+.One{
+    background-image: url('./assest/R.png');
+    background-size:cover;
+    
+}
+.two{
+    background-image: url('./assest/download.png');
+    
+    background-size:cover;
+    background-color: #0a0a0986;
+    /* background-attachment: ;  */
+
+}
+.three{
+    background-image: url('./assest/download\ \(1\).png');
+    background-size:cover; 
+
+
+}
+
+    
+
+
+
+@media screen and (min-width : 240px) and (max-width : 750px){
+#sectionOne {
+    display: grid;
+
+    align-items: center;
+    justify-content: space-evenly;
+    height: 100vh;
+}
+#layertwo{
+    /* display: block; */
+    background-color: #0a0a0986;
+}
+
+
+#bioinfo, #bioimg {
+    width: 80%;
+    height: 35vh;
+    background-color: #d9d9c3;
+    display: grid;
+
+    align-items: center;
+    justify-content: center;
+    margin: auto;
+    margin-bottom: 20px;
+    margin-top: 10px;
+}
+
+    #sectionTwo {
+        width: 100%;
+        height: auto;
+        
+    }
+    .secTwocontainer {
+        display: grid;
+
+        align-items: center;
+        justify-content: space-evenly;
+        /* background-color: blue; */
+        gap: 20px;
+    }
+    
+    #sectionthree {
+        width: 100%;
+        height: 80vh;
+        display: grid;
+
+        justify-content: space-evenly;
+        background-color: rgb(236, 236, 248);
+    }
+    footer{
+        height: 50vh;
+
+    }
+    .footerlayer{
+        display: grid;
+    }
+    #navigation{
+        display: none;
+
+    }
+    #navMobile{
+        display: grid;
+        padding: 10px;
+    
+    }
+
+
+}
+
+    
+
+
+
+
+
+
+
+
+
+
+
+
